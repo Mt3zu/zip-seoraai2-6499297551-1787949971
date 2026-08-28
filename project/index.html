@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SeoraAI VPT-3.0</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside class="sidebar">
+  <div class="brand"><b>S</b><span>SeoraAI</span></div>
+  <button id="newChat" class="new">＋ New chat</button>
+  <div id="history"></div>
+  <div class="bottom">
+    <button id="apiSettings">API Settings</button>
+    <small>SeoraAI VPT-3.0</small>
+  </div>
+</aside>
+
+<main>
+<header>
+  <button id="menu" class="menu">☰</button>
+  <strong>SeoraAI VPT-3.0⌄</strong>
+  <span id="status" class="status">● Checking API...</span>
+</header>
+
+<section id="chat">
+  <div id="welcome" class="welcome">
+    <div class="biglogo">S</div>
+    <h1>How can I help you?</h1>
+    <p>Chat with your local SeoraAI VPT-3.0 API.</p>
+    <div class="cards">
+      <button>Explain machine learning</button>
+      <button>Write Python code</button>
+      <button>Analyze this project</button>
+      <button>Help me train VPT-3.0</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="composer">
+    <textarea id="input" rows="1" placeholder="Message SeoraAI..."></textarea>
+    <button id="send">↑</button>
+  </div>
+  <div class="hint">Enter to send · Shift+Enter for a new line</div>
+</footer>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
